@@ -1,0 +1,211 @@
+/* ===== 1. Couleurs et réglages de base ===== */
+:root {
+    --bleu: #1f4e79;
+    --vert: #2e7d32;
+    --rouge: #c62828;
+    --gris: #f4f6f8;
+    --bordure: #d0d7de;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--gris);
+    color: #222;
+    line-height: 1.5;
+}
+
+h1 {
+    color: var(--bleu);
+}
+
+/* Zone centrale de largeur limitée */
+.conteneur {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+main.conteneur {
+    padding-top: 25px;
+    padding-bottom: 40px;
+}
+
+/* ===== 2. En-tête et menu ===== */
+.entete {
+    background: var(--bleu);
+    color: white;
+}
+
+.entete .conteneur {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== 3. Bas de page ===== */
+.pied {
+    background: var(--bleu);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+.pied p {
+    margin: 0;
+}
+
+/* ===== 4. Tableau de bord (cartes de l'accueil) ===== */
+.cartes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.carte {
+    flex: 1;
+    min-width: 200px;
+    background: white;
+    border: 1px solid var(--bordure);
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.carte:hover {
+    border-color: var(--bleu);
+}
+
+.nombre {
+    display: block;
+    font-size: 40px;
+    font-weight: bold;
+    color: var(--bleu);
+}
+
+.libelle {
+    display: block;
+    color: #555;
+}
+
+/* ===== 5. Messages de succès et d'erreur ===== */
+.message {
+    padding: 12px 15px;
+    border: 1px solid;
+    border-radius: 6px;
+}
+
+.message-succes {
+    background: #e8f5e9;
+    color: var(--vert);
+    border-color: var(--vert);
+}
+
+.message-erreur {
+    background: #fdecea;
+    color: var(--rouge);
+    border-color: var(--rouge);
+}
+
+/* ===== 6. Tableaux de données ===== */
+.tableau {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 15px;
+}
+
+.tableau th,
+.tableau td {
+    border: 1px solid var(--bordure);
+    padding: 10px;
+    text-align: left;
+}
+
+.tableau th {
+    background: var(--bleu);
+    color: white;
+}
+
+.tableau tr:nth-child(even) {
+    background: var(--gris);
+}
+
+/* ===== 7. Boutons (liens ou <button>) ===== */
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    background: var(--bleu);
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-ajouter   { background: var(--vert); }
+.btn-modifier  { background: var(--bleu); }
+.btn-supprimer { background: var(--rouge); }
+.btn-annuler   { background: #666; }
+
+.btn-petit {
+    padding: 5px 10px;
+    font-size: 13px;
+}
+
+/* ===== 8. Formulaires ===== */
+.formulaire {
+    max-width: 500px;
+    background: white;
+    border: 1px solid var(--bordure);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.formulaire p {
+    margin: 0 0 15px;
+}
+
+.formulaire label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulaire input,
+.formulaire select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--bordure);
+    border-radius: 5px;
+    font-size: 15px;
+}
